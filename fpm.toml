@@ -1,0 +1,24 @@
+name = "fbacktesting"
+version = "0.1.0"
+license = "AGPL-3.0-or-later"
+author = "fbacktesting contributors"
+description = "Backtesting of trading strategies in modern Fortran: a translation of backtesting.py"
+keywords = ["backtesting", "trading", "finance", "optimization"]
+
+[build]
+auto-executables = false
+auto-tests = true
+auto-examples = true
+
+[library]
+source-dir = "src"
+
+[fortran]
+implicit-typing = false
+implicit-external = false
+source-form = "free"
+
+[dependencies]
+fsambo = { path = "../fsambo" }
+# as in fsambo: fscikit-learn's vendored lbfgsb serves both scifort and fscikit-learn
+lbfgsb = { path = "../public_domain/github/fscikit-learn/vendor/lbfgsb" }

@@ -1,0 +1,7 @@
+build/
+*.mod
+*.o
+*.exe
+trades.csv
+equity.csv
+heatmap.csv
